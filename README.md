@@ -1,9 +1,9 @@
-### Hi, I'm Tejas Dhariwal
+## Hi, I'm Tejas Dhariwal
 
-# Learning Machine learning and building projects to solve problems that matter.
+### Learning Machine learning and building projects to solve problems that matter.
 
 
-## Tech Stack
+### Tech Stack
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,django,html,css,js,git,github,vscode,mysql" />
+  <img src="https://skillicons.dev/icons?i=python,django,html,css,git,github" />
 </p>
