@@ -1,3 +1,9 @@
-## About Me
+### Hi, I'm Tejas Dhariwal
 
-I'm a first-year AI & ML student at DSCE, learning machine learning and building useful software. I enjoy working with Python, exploring ML, and developing full-stack applications. Currently learning, experimenting, and building projects that solve real-world problems.
+# Learning Machine learning and building projects to solve problems that matter.
+
+
+## Tech Stack
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,django,html,css,js,git,github,vscode,mysql" />
+</p>
