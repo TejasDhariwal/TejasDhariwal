@@ -7,3 +7,6 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,django,html,css,git,github" />
 </p>
+
+### Connect
+Email: dljassi28@gmail.com
