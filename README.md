@@ -1,6 +1,6 @@
 ## Hi, I'm Tejas Dhariwal
 
-### Learning Machine learning and building projects to solve problems that matter.
+### Learning ML and building projects to solve problems that matter.
 
 
 ### Tech Stack
